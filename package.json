@@ -1,0 +1,40 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Angular portfolio website with reactive state management and modern SCSS architecture.",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --open",
+    "build": "ng build --configuration production",
+    "test": "ng test --watch=false",
+    "lint": "ng lint"
+  },
+  "dependencies": {
+    "@angular/animations": "17.2.3",
+    "@angular/common": "17.2.3",
+    "@angular/compiler": "17.2.3",
+    "@angular/core": "17.2.3",
+    "@angular/forms": "17.2.3",
+    "@angular/platform-browser": "17.2.3",
+    "@angular/platform-browser-dynamic": "17.2.3",
+    "@angular/router": "17.2.3",
+    "rxjs": "7.8.1",
+    "tslib": "2.7.4",
+    "zone.js": "0.14.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "17.2.3",
+    "@angular/cli": "17.2.3",
+    "@angular/compiler-cli": "17.2.3",
+    "@types/jasmine": "4.3.1",
+    "@types/node": "20.14.2",
+    "jasmine-core": "4.8.0",
+    "karma": "6.4.2",
+    "karma-chrome-launcher": "3.3.2",
+    "karma-coverage": "2.2.0",
+    "karma-jasmine": "5.1.0",
+    "karma-jasmine-html-reporter": "2.0.0",
+    "typescript": "5.4.5"
+  }
+}
